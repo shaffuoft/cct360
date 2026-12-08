@@ -1,0 +1,276 @@
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  background-color: #f0dfc5;
+  color: #30271f;
+}
+
+.topbar,
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #182a32;
+  color: #ffffff;
+  padding: 12px 5%;
+  font-size: 15px;
+}
+
+.brand {
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.content {
+  width: 90%;
+  max-width: 1040px;
+  margin: 38px auto;
+}
+
+.scene {
+  display: none;
+  min-height: 510px;
+}
+
+#scene1 {
+  display: block;
+}
+
+.eyebrow {
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: normal;
+  font-size: 44px;
+  margin: 12px 0;
+}
+
+.intro {
+  font-size: 20px;
+  line-height: 1.5;
+  max-width: 680px;
+  margin-bottom: 28px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.panel {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  flex-basis: 310px;
+  margin: 6px;
+  padding: 20px;
+  background-color: #ffffff;
+  color: #302e2a;
+  border: 1px solid #c8c0b7;
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+}
+
+#lifePhoto,
+#memoryPhoto {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 320px;
+  margin: 0 auto;
+}
+
+.memory-list {
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 17px;
+  color: #26343b;
+  background-color: #ffffff;
+  border: 1px solid #9aa6a9;
+  padding: 11px 14px;
+  margin: 5px 0;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e5e8e5;
+}
+
+button:focus {
+  outline: 2px solid #ad7936;
+}
+
+.main-button {
+  background-color: #23434b;
+  color: #ffffff;
+  border: 1px solid #23434b;
+  font-weight: bold;
+}
+
+.main-button:hover {
+  background-color: #3c6067;
+}
+
+.small-button {
+  background-color: #182a32;
+  color: #ffffff;
+  border: 1px solid #a4b5b9;
+}
+
+.small-button:hover {
+  background-color: #36535a;
+}
+
+.memory-button {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  padding: 8px;
+}
+
+.memory-button img {
+  width: 32%;
+  max-width: 116px;
+  margin-right: 14px;
+}
+
+.counter {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.progress-track {
+  background-color: #d5d9d8;
+  width: 100%;
+  height: 7px;
+}
+
+.progress-fill {
+  background-color: #b2834b;
+  width: 0%;
+  height: 7px;
+}
+
+#closeSuitcase,
+#openMemories,
+#finishMemories,
+#restartButton {
+  display: none;
+}
+
+.flight-panel,
+.ending-panel {
+  padding: 25px 5%;
+  background-color: #ffffff;
+  color: #26343b;
+  text-align: center;
+  margin-top: 25px;
+  border: 1px solid #a6b5bb;
+}
+
+.route-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.flight-track {
+  position: relative;
+  height: 105px;
+  margin: 18px 50px 0 0;
+}
+
+#plane {
+  position: absolute;
+  left: 0%;
+  top: 15px;
+  font-size: 45px;
+  color: #315564;
+}
+
+.note {
+  font-size: 14px;
+}
+
+.choice-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.choice-row button {
+  flex-grow: 1;
+  margin-right: 5px;
+}
+
+.weather-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.weather-card {
+  flex: 1;
+  flex-basis: 110px;
+  padding: 12px;
+  margin: 3px;
+}
+
+.lahore {
+  background-color: #efd7af;
+}
+
+.toronto {
+  background-color: #d2e2ed;
+}
+
+.temperature {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+#worldsCanvas {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  margin: 10px auto;
+}
+
+#endingMessage {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 26px;
+}
+
+.footer a,
+.footer p {
+  color: #ffffff;
+  font-size: 15px;
+}
+
+a {
+  color: #23434b;
+}

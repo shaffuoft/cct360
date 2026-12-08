@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Between Two Worlds</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <audio id="sound" loop></audio>
+
+    <header class="topbar">
+      <p class="brand">BETWEEN TWO WORLDS</p>
+      <p id="stageNumber">01 / 05</p>
+
+      <button id="soundButton" class="small-button" onclick="toggleSound()">
+        Sound: off
+      </button>
+    </header>
+
+    <main class="content">
+      <section id="scene1" class="scene">
+        <p class="eyebrow">01 / Lahore, Pakistan</p>
+
+        <h1>What would you carry with you?</h1>
+
+        <p class="intro">
+          A new life is waiting across the world. There is only room for a few
+          familiar things.
+        </p>
+
+        <div class="layout">
+          <div class="panel suitcase-panel">
+            <img
+              class="photo"
+              src="images/suitcase.jpg"
+              alt="An open suitcase packed with clothes"
+            />
+
+            <p id="packedCount" class="counter">0 / 3 memories packed</p>
+
+            <div class="progress-track">
+              <div id="packBar" class="progress-fill"></div>
+            </div>
+
+            <p id="packMessage">Select a memory to put it in your suitcase.</p>
+
+            <button
+              id="closeSuitcase"
+              class="main-button"
+              onclick="startJourney()"
+            >
+              Close the suitcase
+            </button>
+          </div>
+
+          <div class="panel">
+            <p class="eyebrow">Your memories</p>
+
+            <div id="packingOptions" class="memory-list">
+              <button id="item0" class="memory-button" onclick="packItem(0)">
+                <img src="images/pakistan.jpg" alt="Lahore architecture" />
+
+                <span>The city I know</span>
+              </button>
+
+              <button id="item1" class="memory-button" onclick="packItem(1)">
+                <img src="images/memory.jpg" alt="A familiar street" />
+
+                <span>The streets I remember</span>
+              </button>
+
+              <button id="item2" class="memory-button" onclick="packItem(2)">
+                <img
+                  src="images/traditional food.jpg"
+                  alt="Traditional Pakistani food"
+                />
+
+                <span>The taste of home</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="scene2" class="scene">
+        <p class="eyebrow">02 / In transit</p>
+
+        <h1>Somewhere in between.</h1>
+
+        <p id="journeyMessage" class="intro">
+          Leaving everything familiar behind.
+        </p>
+
+        <div class="flight-panel">
+          <div class="route-labels">
+            <span>LAHORE</span>
+            <span>TORONTO</span>
+          </div>
+
+          <div class="flight-track">
+            <div id="plane">✈</div>
+          </div>
+
+          <div class="progress-track">
+            <div id="flightBar" class="progress-fill"></div>
+          </div>
+
+          <p id="flightProgress" class="counter">0% of the way</p>
+        </div>
+
+        <p class="note">The journey continues on its own.</p>
+      </section>
+
+      <section id="scene3" class="scene">
+        <p class="eyebrow">03 / Toronto, Canada</p>
+
+        <h1>Everything feels different.</h1>
+
+        <p class="intro">
+          The streets, the weather, the routine. Explore what a new beginning
+          feels like.
+        </p>
+
+        <div class="layout">
+          <div class="panel">
+            <img
+              id="lifePhoto"
+              class="photo"
+              src="images/canada.jpg"
+              alt="Life in Toronto"
+            />
+
+            <p id="lifeMessage">
+              Select each part of your new life to discover it.
+            </p>
+
+            <div class="choice-row">
+              <button id="life0" onclick="exploreLife(0)">University</button>
+
+              <button id="life1" onclick="exploreLife(1)">Apartment</button>
+
+              <button id="life2" onclick="exploreLife(2)">Weather</button>
+            </div>
+
+            <p id="lifeCount" class="counter">0 / 3 explored</p>
+
+            <button
+              id="openMemories"
+              class="main-button"
+              onclick="openMemories()"
+            >
+              Open your suitcase
+            </button>
+          </div>
+
+          <div class="panel weather-panel">
+            <p class="eyebrow">Two cities, right now</p>
+
+            <div class="weather-row">
+              <div class="weather-card lahore">
+                <p>Lahore</p>
+
+                <p id="lahoreTemp" class="temperature">Loading...</p>
+
+                <p>Pakistan</p>
+              </div>
+
+              <div class="weather-card toronto">
+                <p>Toronto</p>
+
+                <p id="torontoTemp" class="temperature">Loading...</p>
+
+                <p>Canada</p>
+              </div>
+            </div>
+
+            <p id="weatherMessage">Retrieving current temperatures...</p>
+
+            <p class="note">
+              Live weather data:
+              <a href="https://open-meteo.com/" target="_blank"> Open-Meteo </a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="scene4" class="scene">
+        <p class="eyebrow">04 / Memories</p>
+
+        <h1>Home is closer than it seems.</h1>
+
+        <p class="intro">
+          You packed more than belongings. Open each memory and return to a
+          familiar moment.
+        </p>
+
+        <div class="layout">
+          <div class="panel">
+            <img
+              id="memoryPhoto"
+              class="photo"
+              src="images/canada.jpg"
+              alt="A view of the city or a memory of Lahore"
+            />
+
+            <p id="memoryMessage">Your suitcase is waiting to be opened.</p>
+          </div>
+
+          <div class="panel">
+            <p class="eyebrow">Inside your suitcase</p>
+
+            <div id="memoryChoices" class="memory-list"></div>
+
+            <p id="memoryCount" class="counter">0 / 3 memories revisited</p>
+
+            <button
+              id="finishMemories"
+              class="main-button"
+              onclick="showScene(5)"
+            >
+              Carry both worlds with you
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="scene5" class="scene">
+        <p class="eyebrow">05 / Belonging</p>
+
+        <h1>Where is home?</h1>
+
+        <p class="intro">
+          You do not have to leave one identity behind to build another.
+        </p>
+
+        <div class="ending-panel">
+          <div class="route-labels">
+            <span>LAHORE</span>
+            <span>TORONTO</span>
+          </div>
+
+          <canvas id="worldsCanvas" width="600" height="270">
+            Two circles representing Lahore and Toronto.
+          </canvas>
+
+          <button id="mergeButton" class="main-button" onclick="mergeWorlds()">
+            Bring the two worlds together
+          </button>
+
+          <p id="endingMessage">Two places. One person.</p>
+
+          <button id="restartButton" onclick="restartStory()">
+            Experience it again
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>CCT360 / An interactive exploration of home and identity</p>
+
+      <p id="footerPlace">Lahore · Departure</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
